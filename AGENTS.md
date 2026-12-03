@@ -54,6 +54,8 @@ nub run test
 nub run format
 ```
 
+`nub run typecheck` runs `tsrs --noEmit` with `tsrs` `7.1.0-beta.tsrs7`.
+
 `nub run lint` builds first, because `oxlint.config.ts` loads the plugin by its package name.
 
 ## Pull requests
